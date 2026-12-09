@@ -497,18 +497,6 @@
    icon = users | bolt | wrench | factory     color = card accent
    =================================================================== */
 const DASHBOARDS = [
-  { id:"manpower", label:"Manpower", icon:"users", color:"#3b82f6", soft:"#e6efff",
-    url:"https://piclinnovation.github.io/Manpower_Dashboard/",
-    desc:"Approved strength against people present, section by section, with on-time and early arrival.",
-    chips:["Attendance","Shortfall / surplus","Punctuality","Day / night shift"] },
-  { id:"utility", label:"Utility", icon:"bolt", color:"#0ea5e9", soft:"#e0f4fd",
-    url:"https://piclinnovation.github.io/PICL-India-Maintenance_Utility_Dashboard/",
-    desc:"Electricity, gas and water use across lines and areas, day by day or month by month.",
-    chips:["Electricity","HVAC","Compressor","Lighting","Solar / DG","PNG gas","Diesel","Water"] },
-  { id:"maintenance", label:"Maintenance", icon:"wrench", color:"#2563eb", soft:"#e6efff",
-    url:"https://piclinnovation.github.io/PICL_Maintanance_Dashboard/",
-    desc:"Total productive maintenance on the shop floor, filtered by shift and line.",
-    chips:["TPM","Shift-wise","Line-wise","Daily / weekly / monthly"] },
   { id:"manufacturing", label:"Manufacturing", icon:"factory", color:"#6366f1", soft:"#e9e8ff",
     url:"https://piclinnovation.github.io/PICL_COMBINE_Manufacturing_Dashboard-/",
     desc:"Safety, quality, delivery and cost for the daily line review and for leadership trends.",
@@ -516,7 +504,19 @@ const DASHBOARDS = [
   { id:"cost", label:"Cost", icon:"coins", color:"#0d9488", soft:"#dcf5f1",
     url:"https://piclinnovation.github.io/Manufacturing_Cost_Overview/",
     desc:"Manufacturing cost overview from the master data: where the plant spends and how cost moves over time.",
-    chips:["Cost overview","Master data","Cost trend"] }
+    chips:["Cost overview","Master data","Cost trend"] },
+  { id:"maintenance", label:"Maintenance", icon:"wrench", color:"#2563eb", soft:"#e6efff",
+    url:"https://piclinnovation.github.io/PICL_Maintanance_Dashboard/",
+    desc:"Total productive maintenance on the shop floor, filtered by shift and line.",
+    chips:["TPM","Shift-wise","Line-wise","Daily / weekly / monthly"] },
+  { id:"utility", label:"Utility", icon:"bolt", color:"#0ea5e9", soft:"#e0f4fd",
+    url:"https://piclinnovation.github.io/PICL-India-Maintenance_Utility_Dashboard/",
+    desc:"Electricity, gas and water use across lines and areas, day by day or month by month.",
+    chips:["Electricity","HVAC","Compressor","Lighting","Solar / DG","PNG gas","Diesel","Water"] },
+  { id:"manpower", label:"Manpower", icon:"users", color:"#3b82f6", soft:"#e6efff",
+    url:"https://piclinnovation.github.io/Manpower_Dashboard/",
+    desc:"Approved strength against people present, section by section, with on-time and early arrival.",
+    chips:["Attendance","Shortfall / surplus","Punctuality","Day / night shift"] }
 ];
 /* Settings you may want to change */
 const CYCLE_SECONDS = 45;          // TV mode: seconds on each dashboard
