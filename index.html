@@ -512,7 +512,11 @@ const DASHBOARDS = [
   { id:"manufacturing", label:"Manufacturing", icon:"factory", color:"#6366f1", soft:"#e9e8ff",
     url:"https://piclinnovation.github.io/PICL_COMBINE_Manufacturing_Dashboard-/",
     desc:"Safety, quality, delivery and cost for the daily line review and for leadership trends.",
-    chips:["Safety","Quality","Delivery","Cost","Shop floor view","Leadership view"] }
+    chips:["Safety","Quality","Delivery","Cost","Shop floor view","Leadership view"] },
+  { id:"cost", label:"Cost", icon:"coins", color:"#0d9488", soft:"#dcf5f1",
+    url:"https://piclinnovation.github.io/Manufacturing_Cost_Overview/",
+    desc:"Manufacturing cost overview from the master data: where the plant spends and how cost moves over time.",
+    chips:["Cost overview","Master data","Cost trend"] }
 ];
 /* Settings you may want to change */
 const CYCLE_SECONDS = 45;          // TV mode: seconds on each dashboard
@@ -525,6 +529,7 @@ const ICONS = {
   users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
   bolt:'<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>',
   wrench:'<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/>',
+  coins:'<circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/>',
   factory:'<path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/>',
   arrow:'<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
   play:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
